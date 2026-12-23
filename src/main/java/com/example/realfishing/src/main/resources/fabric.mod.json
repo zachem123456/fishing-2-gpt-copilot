@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "realfishing",
+  "version": "${version}",
+  "name": "Realistic Fishing",
+  "description": "Реалистичная рыбалка: наживка, кастомная удочка и уникальная рыба.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.realfishing.RealFishingMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
