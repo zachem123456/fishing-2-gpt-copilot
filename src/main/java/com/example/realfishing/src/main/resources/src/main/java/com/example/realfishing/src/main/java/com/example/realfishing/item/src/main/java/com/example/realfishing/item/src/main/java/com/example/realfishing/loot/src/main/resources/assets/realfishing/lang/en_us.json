@@ -1,0 +1,10 @@
+{
+  "item.realfishing.custom_fishing_rod": "Custom Fishing Rod",
+  "item.realfishing.bait_worm": "Worm Bait",
+  "item.realfishing.bait_insect": "Insect Bait",
+  "item.realfishing.raw_trout": "Raw Trout",
+  "item.realfishing.raw_pike": "Raw Pike",
+  "item.realfishing.raw_carp": "Raw Carp",
+  "item.realfishing.raw_salmon_custom": "Raw Salmon",
+  "message.realfishing.no_bait": "No bait in inventory!"
+}
