@@ -1,0 +1,10 @@
+{
+  "item.realfishing.custom_fishing_rod": "Кастомная удочка",
+  "item.realfishing.bait_worm": "Червячная наживка",
+  "item.realfishing.bait_insect": "Насекомая наживка",
+  "item.realfishing.raw_trout": "Сырая форель",
+  "item.realfishing.raw_pike": "Сырая щука",
+  "item.realfishing.raw_carp": "Сырой карп",
+  "item.realfishing.raw_salmon_custom": "Сырой лосось",
+  "message.realfishing.no_bait": "Нет наживки в инвентаре!"
+}
